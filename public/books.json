@@ -1,0 +1,252 @@
+[{
+  "_id": {
+    "$oid": "6aa282cd44ed4047e785a8b5"
+  },
+  "title": "Before the Coffee Gets Cold",
+  "description": "In a small café in Tokyo, there is a special seat that allows customers to travel back in time. However, there are strict rules: you cannot change the present, you must remain in the café, and you must return before the coffee gets cold. Through several connected stories, customers use this mysterious opportunity to revisit important moments, speak to people from their past, and find closure. The novel explores love, regret, loss, and the importance of the relationships we have in the present.",
+  "author": "Toshikazu Kawaguchi",
+  "genres": [
+    "Fantasy",
+    "Fiction",
+    "Contemporary"
+  ],
+  "image": "/images/before_the_coffee_gets_cold.webp",
+  "published_year": 2019,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa282dc44ed4047e785a8b7"
+  },
+  "title": "Dune",
+  "description": "Paul Atreides and his family are drawn into a dangerous struggle for control of Arrakis, a desert planet that is the only known source of the valuable spice melange. After his family is betrayed, Paul is forced to survive in one of the harshest environments in the universe and becomes connected with the native Fremen people. As political conflict, religion, and powerful forces collide, Paul must discover his own abilities and decide what kind of future he is willing to fight for.",
+  "author": "Frank Herbert",
+  "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Fantasy"
+  ],
+  "image": "/images/dune.webp",
+  "published_year": 1965,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa282e844ed4047e785a8b9"
+  },
+  "title": "Fourth Wing",
+  "description": "Violet Sorrengail was expected to live a quiet life surrounded by books, but instead she is forced to enter the brutal world of dragon riders at Basgiath War College. With deadly challenges around every corner, Violet must prove that she is strong enough to survive while competing against hundreds of other candidates. As she faces dangerous enemies, powerful dragons, and an intense rivalry with Xaden Riorson, Violet begins to uncover secrets that could change everything she thought she knew about the war and the world around her.",
+  "author": "Rebecca Yarros",
+  "genres": [
+    "Fantasy",
+    "Romance",
+    "Young Adult"
+  ],
+  "image": "/images/fourth_wing.webp",
+  "published_year": 2023,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa81bcbdd5c1b85b1ba282c"
+  },
+  "title": "American Dirt",
+  "description": "After a brutal act of violence destroys her life in Acapulco, Lydia and her young son Luca are forced to leave everything behind. With nowhere safe to turn, they begin a dangerous journey north through Mexico toward the United States. Along the way, they encounter fellow migrants, unexpected allies and constant threats as they travel toward a border that promises safety but offers no guarantees. American Dirt is a tense story about survival, loss, hope and the lengths a mother will go to protect her child.",
+  "author": "Jeanine Cummins",
+  "genres": [
+    "Fiction",
+    "Contemporary",
+    "Thriller"
+  ],
+  "image": "/images/american-dirt.webp",
+  "published_year": 2020,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa81e81dd5c1b85b1ba283d"
+  },
+  "title": "Shantaram",
+  "description": "After escaping from an Australian prison, Lin flees to Bombay and disappears into a city full of contradictions, danger and unexpected friendships. As he builds a new life among slum residents, criminals, travelers and political figures, he becomes drawn deeper into a world of loyalty, violence, love and survival. Shantaram follows one man’s attempt to outrun his past while searching for belonging, redemption and a place he can finally call home.",
+  "author": "Gregory David Roberts",
+  "genres": [
+    "Fiction",
+    "Adventure",
+    "Drama"
+  ],
+  "image": "/images/shantaram.webp",
+  "published_year": 2003,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa94ba873f2940361141825"
+  },
+  "title": "The Goldfinch",
+  "description": "After surviving an accident that kills his mother, thirteen-year-old Theo Decker becomes attached to a small painting that reminds him of her. The painting follows him through grief, friendship, obsession and a life increasingly drawn into the darker corners of the art world.",
+  "author": "Donna Tartt",
+  "genres": [
+    "Fiction",
+    "Literary Fiction"
+  ],
+  "image": "/images/the-goldfinch.webp",
+  "published_year": 2013,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa94bff73f2940361141828"
+  },
+  "title": "The Shards",
+  "description": "Seventeen-year-old Bret is a student at an elite Los Angeles school when a new student arrives and a serial killer begins terrorizing the city. As paranoia and obsession grow, Bret becomes convinced the two are connected, blurring the line between what is really happening and what he fears might be true.",
+  "author": "Bret Easton Ellis",
+  "genres": [
+    "Fiction",
+    "Thriller",
+    "Horror"
+  ],
+  "image": "/images/the-shards.webp",
+  "published_year": 2023,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabe2a3b4d7bebba3100f11"
+  },
+  "title": "The Deal",
+  "description": "Hannah Wells is a hardworking college student who has always focused on her studies. When she makes a deal with the popular hockey player Garrett Graham to help each other with their academic struggles, she expects it to be purely practical. However, as they spend more time together, their arrangement develops into something much more complicated, challenging both of them to open up and confront their feelings.",
+  "author": "Elle Kennedy",
+  "genres": [
+    "Romance",
+    "Contemporary",
+    "New Adult"
+  ],
+  "image": "/images/the_deal.webp",
+  "published_year": 2015,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabe3e5b4d7bebba3100f1f"
+  },
+  "title": "The Housemaid",
+  "description": "Millie gets a job as a live-in housemaid for the wealthy Winchester family, hoping for a fresh start. But strange behavior, hidden secrets, and an unsettling atmosphere make her question who she can trust. As she learns more about the family, she realizes that the people inside the house may be hiding far more than she expected.",
+  "author": "Freida McFadden",
+  "genres": [
+    "Psychological Thriller",
+    "Mystery",
+    "Suspense"
+  ],
+  "image": "/images/housemaid.webp",
+  "published_year": 2022,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabe43fb4d7bebba3100f22"
+  },
+  "title": "The Fellowship of the Ring",
+  "description": "Frodo Baggins inherits a powerful and dangerous ring that must be destroyed before the Dark Lord Sauron can reclaim it. Joined by a group of companions, Frodo begins a perilous journey across Middle-earth while facing enemies, ancient dangers, and difficult choices along the way.",
+  "author": "J.R.R. Tolkien",
+  "genres": [
+    "Fantasy",
+    "Adventure",
+    "Fiction"
+  ],
+  "image": "/images/the_fellowship_of_the_ring.webp",
+  "published_year": 1954,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabe4acb4d7bebba3100f25"
+  },
+  "title": "Project Hail Mary",
+  "description": "Ryland Grace wakes up alone on a spaceship with no memory of how he got there. As he slowly recovers his memories, he discovers that he has been sent on a desperate mission to save Earth from an extinction-level threat. Using science, problem-solving, and determination, he must find a way to complete his mission before it is too late.",
+  "author": "Andy Weir",
+  "genres": [
+    "Science Fiction",
+    "Thriller",
+    "Adventure"
+  ],
+  "image": "/images/project_hail_mary.webp",
+  "published_year": 2021,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac062a61052b07df3f4880"
+  },
+  "title": "Kafka on the Shore",
+  "description": "Fifteen-year-old Kafka Tamura runs away from home to escape a dark prophecy and search for answers about his past. At the same time, an elderly man named Nakata, who has a mysterious ability to communicate with cats, begins a journey of his own. As their stories unfold, dreams, memories, music, fate, and reality begin to overlap in unexpected ways. Kafka on the Shore is a surreal and atmospheric novel about identity, loneliness, destiny, and the strange connections between people.",
+  "author": "Haruki Murakamis",
+  "genres": [
+    "Magical Realism",
+    "Literary Fiction"
+  ],
+  "image": "/images/kafka-on-the-shore.webp",
+  "published_year": 2002,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac079261052b07df3f4888"
+  },
+  "title": "Americanah",
+  "description": "Ifemelu leaves Nigeria for the United States, where she must navigate a new culture and confront ideas about race and identity that she had never experienced in the same way before. As she builds a life, career, and relationships in America, she remains connected to her childhood love, Obinze, whose own life takes a very different path. Years later, Ifemelu decides to return to Nigeria and face the country, relationships, and version of herself she left behind. Americanah is a story about love, migration, identity, belonging, and what it means to call a place home.",
+  "author": "Chimamanda Ngozi Adichie",
+  "genres": [
+    "Romance",
+    "Social Commentary"
+  ],
+  "image": "/images/americanah.webp",
+  "published_year": 2013,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0ad561052b07df3f489b"
+  },
+  "title": "Dust Child",
+  "description": "Set during the Việt Nam War and decades after its end, Dust Child follows several lives shaped by the lasting consequences of war. Sisters Trang and Quỳnh leave their rural home for Sài Gòn in the hope of earning money for their struggling family, while an American veteran later returns to Việt Nam carrying memories and regrets from his past. Their stories intersect with that of Phong, an Amerasian man searching for the truth about his parents and his identity. Moving between past and present, the novel explores family, trauma, belonging, forgiveness and the ways decisions made during war can echo across generations. ",
+  "author": "Nguyễn Phan Quế Mai",
+  "genres": [
+    "Historical Fiction",
+    "Family Saga",
+    "War"
+  ],
+  "image": "/images/dust-child.webp",
+  "published_year": 2023,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b2a61052b07df3f48a0"
+  },
+  "title": "The Wall",
+  "description": "A woman staying at a hunting lodge in the Austrian mountains wakes one morning to discover that an invisible wall has appeared, cutting her off completely from the outside world. Beyond the barrier, everything seems frozen and lifeless. Alone except for a dog, a cow and a cat, she must learn to survive by growing food, caring for the animals and adapting to an isolated existence in the mountains. As the days turn into months and years, survival becomes only part of her struggle. The Wall is a quiet and unsettling exploration of isolation, identity, nature and what remains of a person when society disappears.",
+  "author": "Marlen Haushofer",
+  "genres": [
+    "Dystopian",
+    "Psychological",
+    "Fiction"
+  ],
+  "image": "/images/the-wall.webp",
+  "published_year": 1963,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0ba161052b07df3f48a5"
+  },
+  "title": "Moby Dick",
+  "description": "Ishmael joins the crew of the whaling ship Pequod, commanded by Captain Ahab, a man consumed by his obsession with hunting Moby Dick, the enormous white whale that cost him his leg. As the ship travels across the world’s oceans, Ahab’s desire for revenge grows increasingly dangerous, pulling the entire crew into his personal quest. What begins as a whaling voyage becomes an epic story of obsession, fate, survival and humanity’s struggle against the power of nature.",
+  "author": "Herman Melville",
+  "genres": [
+    "Classics",
+    "Adventure"
+  ],
+  "image": "/images/moby-dick.webp",
+  "published_year": 1851,
+  "__v": 0
+}]

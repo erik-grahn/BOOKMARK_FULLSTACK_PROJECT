@@ -1,0 +1,207 @@
+[{
+  "_id": {
+    "$oid": "6aa27000d98ae1cce38d1870"
+  },
+  "name": "Erik",
+  "content": "dålig bok",
+  "rating": 3,
+  "created_at": {
+    "$date": "2026-09-10T08:53:20.290Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa2b4087c8ea534913e4c0a"
+  },
+  "name": "Snape",
+  "content": "Snape, Snape, Severus Snape",
+  "rating": 4,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-10T13:43:36.571Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa2f2087d25b0b89ba9a27b"
+  },
+  "name": "Hermione",
+  "content": "I'm Hermione, Hermione, Hermione",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-10T18:08:08.833Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa2f3fa7d25b0b89ba9a280"
+  },
+  "name": "Dumbledor",
+  "content": "Dumbledor!!!!! (1 star because I was dead throughout the whole ordeal)",
+  "rating": 1,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-10T18:16:26.813Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa4181f91346f080402fa76"
+  },
+  "name": "McJesus",
+  "content": "Gillar inte att han lyfter upp henne för en puss. Nån kan göra illa sig. Bra bok dock.",
+  "rating": 4,
+  "book_id": {
+    "$oid": "6aa282bd44ed4047e785a8b3"
+  },
+  "created_at": {
+    "$date": "2026-09-11T15:02:55.820Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa7b18ac1a595b8dfd4c1c9"
+  },
+  "name": "Draco",
+  "content": "My dad is a coward and I cry myself to sleep at night.",
+  "rating": 2,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-14T08:34:18.569Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa823c7dd5c1b85b1ba2857"
+  },
+  "name": "Pablo Escobar",
+  "content": "Very believable",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aa81bcbdd5c1b85b1ba282c"
+  },
+  "created_at": {
+    "$date": "2026-09-14T16:41:43.325Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aaa8fd2b30311eeae034ec4"
+  },
+  "name": "Harry",
+  "content": "I'm Harry Potter,  Harry, Harry Potter",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-16T12:47:14.954Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aaaec26b9e2f903d638c883"
+  },
+  "name": "Ron",
+  "content": "Ron, Ron, Ron Weasley (Got my girl in the end, so this book is alright by me!)",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-16T19:21:10.905Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabd6df26cd98d266c1795d"
+  },
+  "name": "erkans",
+  "content": "en go review",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aa81bcbdd5c1b85b1ba282c"
+  },
+  "created_at": {
+    "$date": "2026-09-17T12:02:39.800Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0e0061052b07df3f48df"
+  },
+  "name": "Dennis Rodman",
+  "content": "Totally bonkers",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aac0b2a61052b07df3f48a0"
+  },
+  "created_at": {
+    "$date": "2026-09-17T15:57:52.099Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac36cc37f07e51e1eacb78"
+  },
+  "name": "Erik",
+  "content": "Harry Potter är en hövlans grabb!",
+  "rating": 4,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-17T18:51:56.654Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac377e37f07e51e1eacbb5"
+  },
+  "name": "Erik",
+  "content": "Hjehej",
+  "rating": 4,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-17T18:54:54.315Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacd43437f07e51e1eacc6a"
+  },
+  "name": "Erik",
+  "content": "Jättebra bok!!!",
+  "rating": 5,
+  "book_id": {
+    "$oid": "6aa171857487624ff6496968"
+  },
+  "created_at": {
+    "$date": "2026-09-18T06:03:32.334Z"
+  },
+  "__v": 0
+}]

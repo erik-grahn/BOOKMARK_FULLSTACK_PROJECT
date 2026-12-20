@@ -125,11 +125,18 @@ async function showReviews(user) {
 
   reviewsList.innerHTML = '';
 
+  if (reviews.length < 1) {
+    reviewsList.innerHTML = '<h5>No reviews for this book have been left yet!</h5>';
+  } else {
+    reviewsList.innerHTML = '<h5 class="mb-4">See what others have to say about this book:</h5>';
+  }
+
   reviews.forEach(review => {
     addReviewToList(review, user?.is_admin === true);
   });
 
   handleDeleteReviewBtns(user);
+  showReviews(user);
 }
 
 async function showReviewFormForUser() {
@@ -139,11 +146,26 @@ async function showReviewFormForUser() {
   try {
     const user = await getCurrentUser();
 
+    reviewMessage.innerHTML = `
+      <hr class="review-divider my-5"/>
+        <p>Please
+          <button type="button" class="btn btn-link p-0 align-baseline" style="color: inherit" data-bs-toggle="modal"data-bs-target="#login-modal">log in</button>
+        to leave a review.</p>
+        `;
+
     if (user && user.is_admin === false) {
       console.log('Show review-form to user');
 
+      reviewMessage.innerHTML = '';
+
       reviewForm.classList.remove('d-none');
       reviewMessage.classList.add('d-none');
+    }
+
+    if (user && user.is_admin === true) {
+      console.log('Tell admin to log in as user to write review');
+
+      reviewMessage.innerHTML = '<p>You need to be logged in as user to write reviews.</p>';
     }
 
     await showReviews(user);
