@@ -1,4 +1,4 @@
-function showLoggedInUser(user) {
+export function showLoggedInUser(user) {
   document.getElementById('auth-content').classList.add('d-none');
   document.getElementById('account-content').classList.remove('d-none');
 
@@ -79,9 +79,5 @@ async function checkSession() {
   }
 }
 
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = { showLoggedInUser };
-} else {
-  checkSession();
-  login();
-}
+checkSession();
+login();

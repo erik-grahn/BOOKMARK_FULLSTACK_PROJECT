@@ -1,4 +1,4 @@
-function renderUsers(users) {
+export function renderUsers(users) {
   const tableBody = document.getElementById('users-table-body');
 
   tableBody.innerHTML = users
@@ -68,8 +68,4 @@ async function deleteUser(userId) {
   }
 }
 
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = { renderUsers };
-} else {
-  getUsers();
-}
+getUsers();
