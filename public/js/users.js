@@ -68,4 +68,8 @@ async function deleteUser(userId) {
   }
 }
 
-getUsers();
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { renderUsers };
+} else {
+  getUsers();
+}

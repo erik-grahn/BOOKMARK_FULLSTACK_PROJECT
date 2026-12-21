@@ -79,5 +79,9 @@ async function checkSession() {
   }
 }
 
-checkSession();
-login();
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { showLoggedInUser };
+} else {
+  checkSession();
+  login();
+}
