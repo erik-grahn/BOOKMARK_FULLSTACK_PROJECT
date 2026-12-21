@@ -1,3 +1,5 @@
+import { toggleSortOrder } from './utils';
+
 const booksList = document.getElementById('books-list');
 const searchInput = document.getElementById('search-input');
 const sortBtn = document.getElementById('sort-btn');
@@ -12,12 +14,11 @@ searchInput.addEventListener('input', () => {
 });
 
 sortBtn.addEventListener('click', () => {
+  sortOrder = toggleSortOrder(sortOrder);
   if (sortOrder === 'asc') {
-    sortOrder = 'desc';
     ascIcon.classList.add('d-none');
     descIcon.classList.remove('d-none');
   } else {
-    sortOrder = 'asc';
     ascIcon.classList.remove('d-none');
     descIcon.classList.add('d-none');
   }
