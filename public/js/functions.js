@@ -16,6 +16,12 @@ async function getCurrentUser() {
 function togglePassword() {
   const passwordInput = document.getElementById('login-password');
   const togglePasswordBtn = document.querySelector('.toggle-password');
+
+  // bugg i koden som fixas med en return
+
+  if (!togglePasswordBtn || !passwordInput) {
+    return;
+  }
   const eyeOpen = togglePasswordBtn.querySelector('.eye-open');
   const eyeClosed = togglePasswordBtn.querySelector('.eye-closed');
 
