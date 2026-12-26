@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "lint": "eslint .",
     "test": "vitest",
     "dev": "npx tsx watch api/index.ts",
     "build": "npx tsc --build",
@@ -27,8 +28,11 @@
     "@types/dotenv": "^8.2.3",
     "@types/express": "^5.0.0",
     "@types/jsonwebtoken": "^9.0.9",
+    "@typescript-eslint/parser": "^8.77.0",
     "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
     "jsdom": "^29.1.1",
+    "prettier": "3.10.3",
     "tsx": "^4.19.3",
     "typescript": "^5.8.2",
     "vitest": "^5.1.2"
