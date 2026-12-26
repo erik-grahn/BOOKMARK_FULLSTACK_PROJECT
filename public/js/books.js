@@ -1,4 +1,4 @@
-import { toggleSortOrder } from './utils';
+import { toggleSortOrder } from './utils.js';
 
 const booksList = document.getElementById('books-list');
 const searchInput = document.getElementById('search-input');
