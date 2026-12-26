@@ -41,13 +41,13 @@ const bookId = '6aa81bcbdd5c1b85b1ba282c';
 
 //   it('should auth log in, create jwt, and display personal welcome message', () => {
 //     const username = 'erik';
-//     const password = '<test-password>';
+//     const password = 'britta123';
 
 //     cy.get('#login-btn').click();
 //   });
 //   it('should reject log in attempt and display error message', () => {
 //     const username = 'erik';
-//     const password = '<test-password>';
+//     const password = 'wrongpassword';
 
 //     cy.get('#login-btn').click();
 
@@ -58,7 +58,7 @@ const bookId = '6aa81bcbdd5c1b85b1ba282c';
 //   });
 //   it('should be able to open modal when logged in', () => {
 //     const username = 'erik';
-//     const password = '<test-password>';
+//     const password = 'britta123';
 
 //     cy.get('#login-btn').click();
 
@@ -76,7 +76,7 @@ const bookId = '6aa81bcbdd5c1b85b1ba282c';
 //   });
 //   it('should be able to log out when logged in', () => {
 //     const username = 'erik';
-//     const password = '<test-password>';
+//     const password = 'britta123';
 
 //     cy.get('#login-btn').click();
 
