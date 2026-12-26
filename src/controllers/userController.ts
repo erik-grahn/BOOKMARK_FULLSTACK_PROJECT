@@ -138,7 +138,7 @@ export const deleteUser = async (req: AuthRequest, res: Response) => {
       }
     }
     await User.deleteOne({ _id: id });
-    res.json({ message: 'User deleted' });
+    res.status(200).json({ message: 'User deleted' });
   } catch (error) {
     res.status(500).json({
       message: 'Internal server error',
