@@ -25,19 +25,19 @@ async function postReview() {
       book_id: reviewBookId,
     }),
   });
-  const data = await response.json();
-  console.log(data);
-
-  const user = await getCurrentUser();
-  addReviewToList(data.review, user?.is_admin === true);
+  if (!response.ok) {
+    throw new Error('Could not post review');
+  }
 
   reviewForm.reset();
+  const user = await getCurrentUser();
+  await showReviews(user);
 }
 
 reviewForm.addEventListener('submit', event => {
   event.preventDefault();
 
-  postReview();
+  postReview().catch(console.error);
 });
 
 // --------------------------------------------------------
@@ -136,7 +136,6 @@ async function showReviews(user) {
   });
 
   handleDeleteReviewBtns(user);
-  showReviews(user);
 }
 
 async function showReviewFormForUser() {
