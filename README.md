@@ -1,3 +1,11 @@
+///
+
+_**This is a continuation and altered version of a repo from a school group project. The text below belongs to the original repo.**_
+
+///
+
+---
+
 # Bookmark API
 
 Bookmark is a fullstack book application created as a group assignment in the API Development course at Medieinstitutet. The application allows visitors to browse books and reviews, while registered users can log in and manage their account. Administrators have access to protected functionality for managing users and books.
