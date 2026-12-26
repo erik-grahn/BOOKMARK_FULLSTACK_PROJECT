@@ -62,7 +62,7 @@ async function getBooks(searchQuery = '') {
               </p> 
             </div>
 
-            <button class="btn btn-light view-book-btn px-3 mt-auto align-self-start">
+            <button id="view-${book._id}" class="btn btn-light view-book-btn px-3 mt-auto align-self-start">
               View book
             </button>
 
