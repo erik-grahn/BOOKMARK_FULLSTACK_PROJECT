@@ -6,7 +6,6 @@ export interface AuthRequest extends Request {
 }
 
 export const verifyToken = async (req: AuthRequest, res: Response, next: NextFunction) => {
-  //console.log(req.cookies.accessToken)
   if (req.cookies.accessToken === undefined) {
     res.status(401).send();
     return;
@@ -21,4 +20,13 @@ export const verifyToken = async (req: AuthRequest, res: Response, next: NextFun
     req.user = decoded;
     next();
   });
+};
+
+export const verifyTokenIfPresent = (req: AuthRequest, res: Response, next: NextFunction) => {
+  if (req.cookies.accessToken === undefined) {
+    next();
+    return;
+  }
+
+  return verifyToken(req, res, next);
 };

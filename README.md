@@ -84,7 +84,7 @@ Bookmark is a fullstack book application created as a group assignment in the AP
 <td></td>
 <td>GET</td>
 <td><code>/api/auth/me</code></td>
-<td>Authenticated</td>
+<td>Public (returns <code>{"user":null}</code> without a session cookie)</td>
 </tr>
 
 <tr>
